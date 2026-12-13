@@ -1,10 +1,10 @@
 # Felipe Seiji
 
-**Desenvolvedor Backend Java / Spring Boot • Infraestrutura e Suporte de TI**
+**Desenvolvedor Backend Java (Spring Boot) • Infraestrutura e Suporte de TI**
 
 Mogi das Cruzes, SP · [LinkedIn](https://www.linkedin.com/in/felipe-seiji-dev/) · [Portfólio](https://felipeseiji.github.io/FelipeSeiji/)
 
-Sou estudante de Engenharia de Software na UMC, com conclusão prevista para dezembro de 2026, e formado em Desenvolvimento Web pela Anhanguera. Atuo com suporte técnico, redes e administração de contas no Active Directory, enquanto desenvolvo aplicações backend com Java e Spring Boot.
+Sou estudante de Engenharia de Software na UMC, com conclusão prevista para dezembro de 2026, e formado em Desenvolvimento Web pela Anhanguera. Atuo com suporte técnico, redes e administração de contas no Active Directory, enquanto desenvolvo aplicações backend com Java (Spring Boot).
 
 Meu foco é construir APIs REST com persistência de dados, autenticação, controle de acesso e testes automatizados.
 
@@ -14,7 +14,7 @@ Meu foco é construir APIs REST com persistência de dados, autenticação, cont
 
 Projeto de TCC que reúne uma API Spring Boot e uma interface React para organizar cursos, matrículas, videoaulas, questionários e acompanhamento de progresso dos alunos.
 
-- **Backend e dados:** Java 21, Spring Boot, Spring Data JPA, PostgreSQL e Redis para sessões.
+- **Backend e dados:** Java (Spring Boot), Spring Data JPA, PostgreSQL e Redis para sessões.
 - **Segurança:** Spring Security, autenticação em duas etapas, senhas com Argon2id e permissões para alunos, professores e administradores.
 - **Gestão e rastreabilidade:** administração do catálogo, auditoria e aceite versionado de documentos.
 - **Testes:** JUnit, Testcontainers, Vitest e Testing Library.
@@ -38,19 +38,19 @@ Julho de 2025 — maio de 2026
 
 | Área | Tecnologias e práticas |
 | --- | --- |
-| Backend | Java 21/25, Spring Boot, Spring Security, Hibernate/JPA, Maven, APIs REST |
+| Backend | Java (Spring Boot), Spring Security, Hibernate/JPA, Maven, APIs REST |
 | Frontend e linguagens | React, JavaScript, HTML5/CSS3, Python, SQL |
 | Dados | PostgreSQL, MySQL, Redis |
 | Testes | JUnit, Testcontainers, Vitest, Testing Library |
 | Infraestrutura e segurança | Active Directory, redes LAN, Helpdesk, hardware, 2FA, JWT |
-| Ferramentas | Git, GitHub, IntelliJ IDEA, VS Code, Power BI |
+| Ferramentas | Git, GitHub, IntelliJ IDEA, VS Code |
 
 ## Formação
 
 - **Engenharia de Software — UMC:** conclusão prevista para dezembro de 2026.
 - **Desenvolvimento Web — Anhanguera:** concluído em julho de 2025.
 - **Inglês:** intermediário para leitura e escrita técnica.
-- **Cursos complementares:** SOLYD ONE, Inglês Prof. Kenny e Sustentabilidade (Globo).
+- **Cursos complementares:** SOLYD ONE, Inglês Prof. Kenny.
 
 ## Contato
 
