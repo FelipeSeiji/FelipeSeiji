@@ -1,6 +1,6 @@
 # Felipe Seiji
 
-**Desenvolvedor Backend Java (Spring Boot) • Infraestrutura e Suporte de TI**
+**Desenvolvedor Backend**
 
 Mogi das Cruzes, SP · [LinkedIn](https://www.linkedin.com/in/felipe-seiji-dev/) · [Portfólio](https://felipeseiji.github.io/FelipeSeiji/)
 
