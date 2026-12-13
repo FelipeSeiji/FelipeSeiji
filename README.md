@@ -2,7 +2,7 @@
 
 **Desenvolvedor Backend • Infraestrutura e Suporte de TI**
 
-Mogi das Cruzes, SP · [LinkedIn](https://www.linkedin.com/in/felipe-seiji-dev/) · [Portfólio](https://felipeseiji.github.io/FelipeSeiji/)
+Mogi das Cruzes, SP · [LinkedIn](https://www.linkedin.com/in/felipe-seiji-dev/)
 
 Sou estudante de Engenharia de Software na UMC, com conclusão prevista para dezembro de 2026, e formado em Desenvolvimento Web pela Anhanguera. Atuo com suporte técnico, redes e administração de contas no Active Directory, enquanto desenvolvo aplicações backend com Java (Spring Boot).
 
