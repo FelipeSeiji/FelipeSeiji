@@ -1,6 +1,6 @@
 # Felipe Seiji
 
-**Desenvolvedor Backend**
+**Desenvolvedor Backend • Infraestrutura e Suporte de TI**
 
 Mogi das Cruzes, SP · [LinkedIn](https://www.linkedin.com/in/felipe-seiji-dev/) · [Portfólio](https://felipeseiji.github.io/FelipeSeiji/)
 
